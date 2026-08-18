@@ -1,0 +1,49 @@
+{
+  "project": "AI-Based Intelligent Skill Mapping and Career Recommendation System",
+  "module": "Module 4 - Model + Mapping Artifacts Serialization",
+  "artifact_count": 7,
+  "artifacts": [
+    {
+      "filename": "career_model.pkl",
+      "size_bytes": 68015682,
+      "sha256": "5bc0b0ce6abb166251bbf82c4abdc8bde33d5ebca5f557a69f65386b7ac7fb80",
+      "description": "Trained RandomForestClassifier (Module 3) \u2014 predicts career role from skill vector"
+    },
+    {
+      "filename": "skill_vectorizer.pkl",
+      "size_bytes": 1820,
+      "sha256": "475bc39dd833b5569ef30e232b8796a0a9fc39b635b08b61e34ddf7c00ce234c",
+      "description": "Fitted MultiLabelBinarizer (Module 2) \u2014 converts skill lists to the model's input vector"
+    },
+    {
+      "filename": "label_encoder.pkl",
+      "size_bytes": 547,
+      "sha256": "0bb3fecfe63a7ad2819427e80bb5167e43ddeb18573f1568628520f35e3169a4",
+      "description": "Fitted LabelEncoder (Module 2) \u2014 converts model output indices back to role names"
+    },
+    {
+      "filename": "master_skills_list.pkl",
+      "size_bytes": 1542,
+      "sha256": "c095e53c0af855c53849bcf6605821e9518f1a201c248763748ccd82cea0cd12",
+      "description": "Master skill vocabulary (Module 1) \u2014 populates the manual-input multiselect"
+    },
+    {
+      "filename": "skill_category_map.pkl",
+      "size_bytes": 1901,
+      "sha256": "cacfb6925c5ccc2e340667026db7f14cc78674fe72d3edc0f9ae92d5d4f17785",
+      "description": "Skill -> category dictionary (Module 1) \u2014 powers Radar Chart / Skill Score / Skill Gap grouping"
+    },
+    {
+      "filename": "role_skill_map.pkl",
+      "size_bytes": 3145,
+      "sha256": "e1d288acba8c524b694173fe5d41d376e3d126f3217688157ab71796a86c04c5",
+      "description": "Role -> ideal skill set (Module 1) \u2014 powers Skill Gap Analysis and Resume vs Industry Match Score"
+    },
+    {
+      "filename": "feature_importance.pkl",
+      "size_bytes": 2586,
+      "sha256": "3fcd8f0fc2fe57037a80d9bae961cb5d14ff5b6dc73820d30b943be1d703bd36",
+      "description": "Skill -> global RF importance (Module 3) \u2014 powers the Explainable AI 'why this role' cards"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+/* ==========================================================================
+   AI Career Compass -- custom styling
+   Loaded via utils.helpers.inject_custom_css() from assets/style.css
+   ========================================================================== */
+
+:root {
+    --cc-primary: #4C72B0;
+    --cc-primary-dark: #34517d;
+    --cc-accent: #CCB974;
+    --cc-bg-card: #ffffff;
+    --cc-border: #e6e9ef;
+    --cc-text-muted: #5a6472;
+}
+
+/* ---- App header banner ---- */
+.cc-header {
+    background: linear-gradient(135deg, var(--cc-primary) 0%, var(--cc-primary-dark) 100%);
+    padding: 2rem 2.25rem;
+    border-radius: 14px;
+    color: #ffffff;
+    margin-bottom: 1.75rem;
+    box-shadow: 0 4px 18px rgba(52, 81, 125, 0.25);
+}
+
+.cc-header h1 {
+    margin: 0;
+    font-size: 2.1rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.cc-header p {
+    margin: 0.4rem 0 0 0;
+    font-size: 1.05rem;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* ---- Section headers ---- */
+.cc-section-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--cc-primary-dark);
+    margin: 1.75rem 0 0.75rem 0;
+    border-left: 5px solid var(--cc-accent);
+    padding-left: 0.6rem;
+}
+
+/* ---- Info / status cards ---- */
+.cc-card {
+    background: var(--cc-bg-card);
+    border: 1px solid var(--cc-border);
+    border-radius: 12px;
+    padding: 1.1rem 1.3rem;
+    box-shadow: 0 2px 8px rgba(20, 30, 60, 0.05);
+    height: 100%;
+}
+
+.cc-card h3 {
+    margin: 0 0 0.3rem 0;
+    font-size: 0.95rem;
+    color: var(--cc-text-muted);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.cc-card p {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--cc-primary-dark);
+}
+
+/* ---- Step list on the Home page ---- */
+.cc-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.9rem;
+    padding: 0.6rem 0;
+}
+
+.cc-step-number {
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--cc-primary);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.cc-step-text b {
+    color: var(--cc-primary-dark);
+}
+
+/* ---- Footer ---- */
+.cc-footer {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--cc-border);
+    color: var(--cc-text-muted);
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+/* ---- Sidebar tidy-up ---- */
+section[data-testid="stSidebar"] .cc-sidebar-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--cc-primary-dark);
+    margin-bottom: 0.25rem;
+}
