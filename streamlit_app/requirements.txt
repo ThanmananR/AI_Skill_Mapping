@@ -3,9 +3,9 @@ streamlit>=1.32.0
 
 # ML / data (must reasonably match the versions used to train the
 # Module 1-4 artifacts -- scikit-learn unpickles are version-sensitive)
-scikit-learn>=1.7.2
-pandas>=2.0.0
-numpy>=1.24.0
+scikit-learn==1.7.2
+pandas==2.3.3
+numpy==2.2.6
 
 # Charting (radar chart, confidence bar chart, skill-gap chart)
 matplotlib>=3.7.0
